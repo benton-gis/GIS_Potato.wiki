@@ -11,6 +11,7 @@ conda create -n ortho_env -c conda-forge
 conda install -n ortho_env -c conda-forge gdal numpy scipy</pre>
 
 ## Script
+Copy and save this script and run from ortho_env.
 <pre>
 import os
 from osgeo import gdal
