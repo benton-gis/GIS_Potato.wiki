@@ -148,3 +148,5 @@ for fname in os.listdir(input_dir):
 
     sharpen_raster(in_file, out_file)
 </pre>
+
+## Run FME to create ECW
