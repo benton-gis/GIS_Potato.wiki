@@ -20,8 +20,8 @@ from scipy.ndimage import convolve, binary_dilation
 
 # ---------------- CONFIG ----------------
 
-input_dir = r'H:\_RPA_Processing\Stage2\CATTERICK\ORTHO_TILE'
-output_dir = r'H:\_RPA_Processing\Stage2\CATTERICK\ORTHO_TILE_CONVO_SHARPENED_MEDIUM'
+input_dir = r'..\ORTHO_TILE'
+output_dir = r'..\ORTHO_TILE_CONVO_SHARPENED_MEDIUM'
 
 # Number of pixels around tile edges to leave UNCHANGED
 EDGE_BUFFER = 2  # increase to 3–4 for strong sharpening
