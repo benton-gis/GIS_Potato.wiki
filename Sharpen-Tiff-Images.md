@@ -1,4 +1,3 @@
-# Sharpen Tiff Images
 ## Introduction
 Script to sharpen Tiff images output from Agisoft 2.2.2
 
